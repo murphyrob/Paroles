@@ -1,17 +1,17 @@
 /* Parole service worker: keeps the app working with no internet.
    When you change any file, bump VERSION so tablets pick up the update. */
-const VERSION = 'parole-v1.11';
+const VERSION = 'parole-v1.11.1';
 const FILES = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png',
-  './fonts/AtkinsonHyperlegible-Regular.ttf',
-  './fonts/AtkinsonHyperlegible-Bold.ttf',
-  './data/frequences-fr.js',
-  './data/frequences-en.js'
+  './Icons/icon-192.png',
+  './Icons/icon-512.png',
+  './Icons/apple-touch-icon.png',
+  './Fonts/AtkinsonHyperlegible-Regular.ttf',
+  './Fonts/AtkinsonHyperlegible-Bold.ttf',
+  './Data/frequences-fr.js',
+  './Data/frequences-en.js'
 ];
 
 self.addEventListener('install', (e) => {
